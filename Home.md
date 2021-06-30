@@ -2,5 +2,5 @@
 
 Name is not final.
 
-## Author:
+## Author
 ### [Felipe Araujo](https://github.com/f-q-a)
