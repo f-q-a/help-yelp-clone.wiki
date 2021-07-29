@@ -19,7 +19,7 @@ Help is an app that allows users to share reviews of businesses.
 ### PostgreSQL
 * PostgreSQL was chosen to be the database used for this project because it is very simple to use and in general to interact with through Flask.
 
-###Faker
+### Faker
 * The Faker library was used to create the seed data for users.
 
 
