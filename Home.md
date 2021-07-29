@@ -17,15 +17,15 @@ Help is an app for reviewing and finding businesses/contractors/service provider
 * Flask-SQLALchemy drastically facilitated the process of retrieving data from the database and sending it to the frontend, it is very easy to understand and use.
 
 ### PostgreSQL
-* PostgreSQL was chosen to be the database used for this project because it is very simple to use and in general to interact with through Flask.
+* PostgreSQL was chosen to be the database used for this project because it is very simple to use and especially to interact with through Flask-SQLAlchemy.
 
 ### Faker
-* The Faker library was used to create the seed data for users.
+* The Faker library was used to create some of the seed data for users.
 
 
 ## Reflections
 
-In the future, I would like to flesh the app out a bit more to allow users to customize their profiles and also to use the google maps API to provide a visual representation of where all the businesses that are returned by the search results are located. As it stands right now, the app's main features are full CRUD functionality on reviews and businesses.
+In the future, I would like to flesh the app out a bit more to allow users to customize their profiles and also to use the google maps API to provide a visual representation of where all of the businesses that are returned by the search results are located. As it stands right now, the app's main features are full CRUD functionality on reviews and businesses.
 
 ## Author
 ### [Felipe Araujo](https://github.com/f-q-a)
