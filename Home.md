@@ -5,22 +5,22 @@ Help is an app that allows users to share reviews of businesses.
 
 ## Frontend
 ### React
-*Help is a react application; all of the frontend views are rendered using React.
+* Help is a react application; all of the frontend views are rendered using React.
 ###Redux
-*The information presented to the user on the frontend is what is retrieved by Redux through thunks that make API calls to the backend server.
+* The information presented to the user on the frontend is what is retrieved by Redux through thunks that make API calls to the backend server.
 
 ## Backend
 ### Flask
-*Flask made implementing the backend routes very straightforward, another reason it was chosen was so that Flask-SQLAlchemy could be used as the ORM for the app.
+* Flask made implementing the backend routes very straightforward, another reason it was chosen was so that Flask-SQLAlchemy could be used as the ORM for the app.
 
 ### Flask-SQLAlchemy
-*Flask-SQLALchemy drastically facilitated the process of retrieving data from the database and sending it to the frontend, it is very easy to understand and use.
+* Flask-SQLALchemy drastically facilitated the process of retrieving data from the database and sending it to the frontend, it is very easy to understand and use.
 
 ### PostgreSQL
-*PostgreSQL was chosen to be the database used for this project because it is very simple to use and in general to interact with through Flask.
+* PostgreSQL was chosen to be the database used for this project because it is very simple to use and in general to interact with through Flask.
 
 ###Faker
-*The Faker library was used to create the seed data for users.
+* The Faker library was used to create the seed data for users.
 
 
 ## Reflections
