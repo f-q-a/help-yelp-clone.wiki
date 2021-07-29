@@ -1,12 +1,12 @@
 # Welcome to the Help wiki!
 
 ## What is Help?
-Help is an app that allows users to share reviews of businesses. 
+Help is an app for reviewing and finding businesses/contractors/service providers for services such as commercial cleaning, construction, plumbing, carpentry, and the like.
 
 ## Frontend
 ### React
 * Help is a react application; all of the frontend views are rendered using React.
-###Redux
+### Redux
 * The information presented to the user on the frontend is what is retrieved by Redux through thunks that make API calls to the backend server.
 
 ## Backend
