@@ -52,7 +52,7 @@ This will render a page for the given business that will include general informa
 * `GET /review/:businessId/`
 * `POST /review/:businessId/:userId/add`
 * `POST /review/:businessId/:userId/edit`
-* `DELETE /review/:businessId/:userId/delete
+* `DELETE /review/:businessId/:userId/delete`
 * `DELETE /review/:businessId/delete`
 
 
