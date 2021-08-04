@@ -16,11 +16,15 @@ Help (name not finalized), is a Yelp-clone where users can submit and read revie
 ### 3. Search
 ***
 * Users can search for businesses that contain specific keywords using the search bar. Upon submission, they will be presented a list of businesses that contain all of keywords specified.
-* On the right-hand side of the search results page there will be a map rendered with markers that correspond with the address for each business contained in the search results.
+* Business names will be rendered as links to the page for that specific business, which will include reviews for that business.
+
+### 4. Businesses
+***
+*Logged in users can add their own businesses to the site. They can edit or delete that business if they wish to do so.
 
 ### 4. Hosting on Heroku
 ***
-* Not yet hosted.
+* https://help-yelp.herokuapp.com/
 
 ### 5. Production README
 ***
